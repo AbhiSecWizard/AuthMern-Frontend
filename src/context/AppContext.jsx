@@ -1,11 +1,13 @@
+
 import axios from "axios";
 import { useEffect, useState } from "react";
 import { createContext } from "react";
 import { toast } from "react-toastify";
 
+
 export const AppContent =createContext()
 
-axios.defaults.withCredentials = true
+axios.defaults.withCredentials = true;
 
 export const AppContextProvider = (props)=>{
 const backendUrl = import.meta.env.VITE_BACKEND_URL
@@ -13,7 +15,7 @@ const [isLoggedin, setIsLoggedin] = useState(false)
 const [userData,setUserData] = useState(false)
 
 
-
+console.warn(backendUrl);
 
 const getAuthState =async ()=>{
 try {
